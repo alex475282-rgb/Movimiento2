@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"Movimiento",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"Movimiento",
+  "parent":{
+    "name":"Scripts",
+    "path":"folders/Scripts.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

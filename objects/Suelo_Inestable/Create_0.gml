@@ -1,0 +1,8 @@
+Tiempo=0
+Estado="Quieto"
+x_inicial=x
+y_inicial=y
+
+sprite_index=Suelo_Inestable_Caida
+sprite_index=Suelo_Inestable_Inestable
+sprite_index=Suelo_Inestable_Quieto

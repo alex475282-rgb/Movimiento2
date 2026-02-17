@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"ColloteTime",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"ColloteTime",
+  "parent":{
+    "name":"Scripts",
+    "path":"folders/Scripts.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}
